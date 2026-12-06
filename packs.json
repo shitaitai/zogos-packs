@@ -13,7 +13,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/598fc2004760",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R7TGtyjMsFCCQdU1eU8V0A1?pwd=ids4",
     "Description": "这是一份原本rimworld的1.7正版移植，社区汉化加凝聚力DLC补正",
-    "Cover": ""
+    "Cover": "covers/cover-01.jpg"
   },
   {
     "Name": "高危航线3D整合包 · 1.0测试版",
@@ -29,7 +29,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/14095081527a",
     "XunleiUrl": "https://pan.xunlei.com/s/VP7RMsH7Qee6p1tF0S8okoabA1?pwd=dtre#",
     "Description": "一个基于3D模组第3人称操控视角体验的1.7整合包可能存在部分bug谨慎体验。",
-    "Cover": ""
+    "Cover": "covers/cover-02.jpg"
   },
   {
     "Name": "重装机兵「装甲洪流」 · 1.0测试版",
@@ -45,7 +45,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/f63c2395b7d7",
     "XunleiUrl": "https://pan.xunlei.com/s/VP7RMA2vira0e2KzqEj_kl5MA1?pwd=iriw#",
     "Description": "以鼠族（Ratkin）为核心的 1.6 全 DLC 整合排版，共 466 个模组。主打太空与种族共存：鼠族 18 个扩展为骨架，串起米莉拉、沃芬、萌螈等多族与 Ancot、DMS 系列，配 Vanilla Gravship Expanded、DMS 失能机关、Mini Gravships 等 20 余个引力船模组，加上载具、机械体与派系扩展。另有外观服装、面部与近战动画、深度存储、性能优化三件套，以及 98 个汉化包，适合追求完整中文、以鼠族与太空叙事为主的中重度整合。",
-    "Cover": ""
+    "Cover": "covers/cover-03.jpg"
   },
   {
     "Name": "边缘创世神序列1号 · 1.0测试版",
@@ -60,8 +60,8 @@
     "UnzippedSize": "7.15GB",
     "QuarkUrl": "https://pan.quark.cn/s/2d05526fe655",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R7ZFe3NsXl1wmcr7pZOp0A1?pwd=m7xh",
-    "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Description": "该整合包为1.7版本诞生之初最早期的整合包，内容量较少，体量适中适合手机用户运行",
+    "Cover": "covers/cover-04.jpg"
   },
   {
     "Name": "花不语整合包 · 测试档-1",
@@ -76,8 +76,8 @@
     "UnzippedSize": "19.0GB",
     "QuarkUrl": "https://pan.quark.cn/s/15341df7509b",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R7eM8R-OHkZOFCYejtYuzA1?pwd=qsrb",
-    "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Description": "花不语系列的最初档排序，包含在花不语整合包之中，仅仅486模组，无rjw",
+    "Cover": "covers/cover-05.jpg"
   },
   {
     "Name": "花不语整合包 · 2.0无瑟瑟版",
@@ -93,7 +93,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/3b1e1235e009",
     "XunleiUrl": "https://pan.xunlei.com/s/VP7NIEa787TTyBl7hBhgg_JRA1?pwd=6wm7#",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-06.jpg"
   },
   {
     "Name": "花不语整合包 · 2.0RJW版",
@@ -109,7 +109,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/3b1e1235e009",
     "XunleiUrl": "https://pan.xunlei.com/s/VP7NIEa787TTyBl7hBhgg_JRA1?pwd=6wm7#",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-07.jpg"
   },
   {
     "Name": "QAQ的基础模组包 · 基底包",
@@ -125,7 +125,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/9fe7e885bb35",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R7i-CIgpflmugaRqJgon2A1?pwd=7xkj",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-08.jpg"
   },
   {
     "Name": "QAQ的失能战争 · ce弹药类模组包",
@@ -141,7 +141,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/1b696547fb1b",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R7kcbaa5iR_6Ru8r6DA0FA1?pwd=yjpg",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-09.jpg"
   },
   {
     "Name": "RAY的环世界光影实验包 · v3",
@@ -157,7 +157,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/184f9c5f2190",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R7p4n0n7VH_pHGtZlCU9mA1?pwd=gvha",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-10.jpg"
   },
   {
     "Name": "边缘创世神 · 满配",
@@ -173,7 +173,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/87d303153432",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8A1TuY3tGEwoTYEsjRJhA1?pwd=77y5",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-11.jpg"
   },
   {
     "Name": "边缘创世神 · 地球之旅",
@@ -189,7 +189,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/87d303153432",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8A1TuY3tGEwoTYEsjRJhA1?pwd=77y5",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-12.jpg"
   },
   {
     "Name": "“千秋”超大份整合包 · v1.0",
@@ -205,7 +205,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/0c53431b14fe",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8DCRxxlsx1NIRTo11bGVA1?pwd=8z9s",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-13.jpg"
   },
   {
     "Name": "元之雨RJW全种族拓展 · v1.0",
@@ -221,7 +221,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/ac888e5bf11a",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8Jy9aa5iR_6Ru8r6DhDwA1?pwd=522g",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-14.jpg"
   },
   {
     "Name": "新元神全种族排序（不含渡鸦 · V2.0",
@@ -237,7 +237,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/9bd8cf1d11b0",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8NtUf7R9gYUn1z_4Oob7A1?pwd=zb4z",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-15.jpg"
   },
   {
     "Name": "黄金40K哥布林中世纪 · v1.0",
@@ -253,7 +253,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/9bd8cf1d11b0",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8NtUf7R9gYUn1z_4Oob7A1?pwd=zb4z",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-16.jpg"
   },
   {
     "Name": "元之雨·创世神改造 · v2.5中世纪",
@@ -269,7 +269,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/9bd8cf1d11b0",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8NtUf7R9gYUn1z_4Oob7A1?pwd=zb4z",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-17.jpg"
   },
   {
     "Name": "爱鼠TV整合包 · v1.5",
@@ -285,7 +285,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/77ebdf263319",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8j-W-JI7fcHq2IRowBc0A1?pwd=fdhn",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-18.jpg"
   },
   {
     "Name": "尘嚣联运 · v1.4",
@@ -301,7 +301,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/a0810a071cb2",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8l3mbbu8UXzeoPbjxXnTA1?pwd=r5ze",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-19.jpg"
   },
   {
     "Name": "鼠恶魔r18g · v1.2",
@@ -317,7 +317,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/45abc26f525c",
     "XunleiUrl": "https://pan.xunlei.com/s/VP5R8nN_CX7hrsRm6zonmdpcA1?pwd=p72p",
     "Description": "暂无简介内容",
-    "Cover": "暂无预览图"
+    "Cover": "covers/cover-20.jpg"
   },
   {
     "Name": "蔚蓝档案 · v2.6",
