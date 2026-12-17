@@ -1,5 +1,37 @@
 [
   {
+    "Name": "渡鸦&涅瓦莲RJW全种族整合包",
+    "ModCount": "870",
+    "GameVersion": "1.6",
+    "CopyCount": "",
+    "Storytellers": "",
+    "LoadTime": "",
+    "MaxFps": "",
+    "Rjw": "✅",
+    "ZipSize": "8.8GB",
+    "UnzippedSize": "",
+    "QuarkUrl": "https://pan.quark.cn/s/741345f28e2c",
+    "XunleiUrl": "https://pan.xunlei.com/s/VP91BgRIUNyHTVgGJfP6AAk1A1?pwd=r6in",
+    "Description": "失踪许久的渡鸦涅瓦莲整合包，1.6最稳定的版本，几乎没有多少bug，包含海量科技和rjw内容。",
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/pack-mxr1q79v.jpg"
+  },
+  {
+    "Name": "新元神全种族排序（不含渡鸦 · V2.0",
+    "ModCount": "732",
+    "GameVersion": "1.6",
+    "CopyCount": "49",
+    "Storytellers": "21",
+    "LoadTime": "9min~",
+    "MaxFps": "900",
+    "Rjw": "✅",
+    "ZipSize": "17.3GB",
+    "UnzippedSize": "52.2GB",
+    "QuarkUrl": "https://pan.quark.cn/s/9bd8cf1d11b0",
+    "XunleiUrl": "https://pan.xunlei.com/s/VP8FRCincDjjNRlqVDLSTP5RA1?pwd=29y9",
+    "Description": "元之雨2.0整合包的全新rjw全种族排序，但需要注意，这依旧一个较为古老的整合包，因此类似渡鸦之类的模组是并未添加的，包括涅瓦莲，但是这个版本已经有米帝国了。",
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-15.jpg"
+  },
+  {
     "Name": "芙宁娜「环世界皆为舞台」 · 10.3F",
     "ModCount": "186",
     "GameVersion": "1.7",
@@ -93,7 +125,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/d3a3ac1cd72f",
     "XunleiUrl": "https://pan.xunlei.com/s/VP91BiJ6GgUOH95E2InAI2SBA1?pwd=64z4",
     "Description": "花不语系列的最初档排序，包含在花不语整合包之中，仅仅486模组，无rjw",
-    "Cover": ""
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-05.jpg"
   },
   {
     "Name": "花不语整合包 · 2.0无瑟瑟版",
@@ -109,7 +141,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/d3a3ac1cd72f",
     "XunleiUrl": "https://pan.xunlei.com/s/VP91BiJ6GgUOH95E2InAI2SBA1?pwd=64z4",
     "Description": "花不语系列的全种族包，去掉rjw的和谐版本",
-    "Cover": ""
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-06.jpg"
   },
   {
     "Name": "花不语整合包 · 2.0RJW版",
@@ -125,7 +157,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/d3a3ac1cd72f",
     "XunleiUrl": "https://pan.xunlei.com/s/VP91BiJ6GgUOH95E2InAI2SBA1?pwd=64z4",
     "Description": "花不语系列的RJW全种族包，该包美狐圣象会导致联合重工炮塔无法射击。",
-    "Cover": ""
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-07.jpg"
   },
   {
     "Name": "QAQ的基础模组包 · 基底包[兼容手机]",
@@ -240,22 +272,6 @@
     "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-14.jpg"
   },
   {
-    "Name": "新元神全种族排序（不含渡鸦 · V2.0",
-    "ModCount": "732",
-    "GameVersion": "1.6",
-    "CopyCount": "49",
-    "Storytellers": "21",
-    "LoadTime": "9min~",
-    "MaxFps": "900",
-    "Rjw": "✅",
-    "ZipSize": "17.3GB",
-    "UnzippedSize": "52.2GB",
-    "QuarkUrl": "https://pan.quark.cn/s/9bd8cf1d11b0",
-    "XunleiUrl": "https://pan.xunlei.com/s/VP8FRCincDjjNRlqVDLSTP5RA1?pwd=29y9",
-    "Description": "元之雨2.0整合包的全新rjw全种族排序，但需要注意，这依旧一个较为古老的整合包，因此类似渡鸦之类的模组是并未添加的，包括涅瓦莲，但是这个版本已经有米帝国了。",
-    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-15.jpg"
-  },
-  {
     "Name": "黄金40K哥布林中世纪 · v1.0",
     "ModCount": "797",
     "GameVersion": "1.6",
@@ -349,7 +365,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/194fb63dd26e",
     "XunleiUrl": "https://pan.xunlei.com/s/VP8LgP3Z2hkbjZ_J6_NvUmYqA1?pwd=skx4",
     "Description": "蔚蓝档案种族包最初版，有明日方舟，蔚蓝档案，以及大量种族模组，和大量家具和建筑美化。",
-    "Cover": ""
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-24.jpg"
   },
   {
     "Name": "蔚蓝新世界 · V1.0",
@@ -365,7 +381,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/194fb63dd26e",
     "XunleiUrl": "https://pan.xunlei.com/s/VP8LgP3Z2hkbjZ_J6_NvUmYqA1?pwd=skx4",
     "Description": "蔚蓝档案系列最新的包，有包含大量的种族美化家具，包含涅瓦莲和渡鸦",
-    "Cover": ""
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-25.jpg"
   },
   {
     "Name": "RJW全种族 · 全套爱鼠",
@@ -381,7 +397,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/45abc26f525c",
     "XunleiUrl": "https://pan.xunlei.com/s/VP8LDNJk1CuGhNKGcOzYq0-qA1?pwd=h6c9",
     "Description": "鼠恶魔最新力作。",
-    "Cover": ""
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-27.jpg"
   },
   {
     "Name": "RJW全种族 · 环地球排序",
@@ -397,7 +413,7 @@
     "QuarkUrl": "https://pan.quark.cn/s/45abc26f525c",
     "XunleiUrl": "https://pan.xunlei.com/s/VP8LDNJk1CuGhNKGcOzYq0-qA1?pwd=h6c9",
     "Description": "最初的rjw全种族包，最为古老，最为经典，因此也最不全种族，很多新种族新模组这个包都几乎没有，也几乎没有任何科技模组",
-    "Cover": ""
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-28.jpg"
   },
   {
     "Name": "1.6哥布林中世纪 · 城汁c合集改",
@@ -413,22 +429,6 @@
     "QuarkUrl": "https://pan.quark.cn/s/b04067e84f11",
     "XunleiUrl": "https://pan.xunlei.com/s/VP8LgAbWXOubpb1YHfQD2cy7A1?pwd=wmqf",
     "Description": "来自steam创意工坊合集城汁c的合集改编的中世纪整合包。",
-    "Cover": ""
-  },
-  {
-    "Name": "渡鸦&涅瓦莲RJW全种族整合包",
-    "ModCount": "870",
-    "GameVersion": "1.6",
-    "CopyCount": "",
-    "Storytellers": "",
-    "LoadTime": "",
-    "MaxFps": "",
-    "Rjw": "✅",
-    "ZipSize": "8.8GB",
-    "UnzippedSize": "",
-    "QuarkUrl": "https://pan.quark.cn/s/741345f28e2c",
-    "XunleiUrl": "https://pan.xunlei.com/s/VP91BgRIUNyHTVgGJfP6AAk1A1?pwd=r6in",
-    "Description": "失踪许久的渡鸦涅瓦莲整合包，1.6最稳定的版本，几乎没有多少bug，包含海量科技和rjw内容。",
-    "Cover": "covers/pack-mxr1q79v.jpg"
+    "Cover": "https://raw.githubusercontent.com/shitaitai/zogos-packs/main/covers/cover-29.jpg"
   }
 ]
