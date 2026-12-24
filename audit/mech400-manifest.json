@@ -1,0 +1,2834 @@
+{
+ "pack": "机械军团400",
+ "gameVersion": "1.7.5037 rev1386",
+ "modCount": 401,
+ "localPresent": 401,
+ "missingPackageIds": [
+  "ab.hatweaker",
+  "arylice.rimworld.automaticstumpchopping.zh",
+  "brrainz.achtung",
+  "brrainz.rangefinder",
+  "cn.justhelpforme",
+  "cn.rimiot",
+  "dani.custommotemaker",
+  "duz.almosttherefork",
+  "merthsoft.designatorshapes",
+  "vanillaexpanded.vfepropsanddecor",
+  "memegoddess.searchanddestroy",
+  "nephlite.orbitaltradecolumn",
+  "savestoragesettings.kv.rw.fishtmp",
+  "van.beasts.zh",
+  "linruo.vpeprotectorrework"
+ ],
+ "testedOn": "1.7.4976 rev1043",
+ "testResult": "boot_ok_play_broken",
+ "mods": [
+  {
+   "workshopId": "2751960076",
+   "name": "Virtue Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3762441264",
+   "name": "Readable Numbers",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3806628817",
+   "name": "A6K Yet Another Hauling Mod",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2990606008",
+   "name": "AB's Head Apparel Tweaker",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2031929206",
+   "name": "Melee Weapons: Speed and Damage",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2646321064",
+   "name": "Medieval Overhaul: Royalty",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2898440531",
+   "name": "Medieval Overhaul: Toggleable Stuff",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3806433703",
+   "name": "米莉拉综合服装拓展",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3750208980",
+   "name": "绮罗服装扩展",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2566316158",
+   "name": "Need Bar Overflow",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3562729067",
+   "name": "Save File Compression",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3740036627",
+   "name": "Ratkin Medievalization",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3139924720",
+   "name": "AF · Dumpling",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2988801276",
+   "name": "Ancot Library",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2988200143",
+   "name": "Kiiro Race",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3256974620",
+   "name": "Milira Race",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3473178683",
+   "name": "Wolfein Race Gene Patch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3773448562",
+   "name": "Milky Way",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3520130671",
+   "name": "Nice Bill Tab",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3520314998",
+   "name": "Nice Bill Tab zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3609897594",
+   "name": "Nice Inventory Tab",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3610403738",
+   "name": "Nice Inventory Tab zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3685058533",
+   "name": "Nice Plants Menu",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3685625301",
+   "name": "Nice Plants Menu zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3079237715",
+   "name": "Packable Containers",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3506573327",
+   "name": "Useful Marks",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3107972819",
+   "name": "More animal beds",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3810048899",
+   "name": "开发者模式汉化 (DevMode Translation)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3469398006",
+   "name": "The Dead Man's Switch - AncientCorps",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3819799478",
+   "name": "The Dead Man's Switch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3689879335",
+   "name": "The Dead Man's Switch - Expedition",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3288321439",
+   "name": "The Dead Man's Switch - Motorized",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3374615241",
+   "name": "The Dead Man's Switch - Synthetic",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3826500999",
+   "name": "The Dead Man's Switch - Taktikmagier",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3853723758",
+   "name": "Fortification - Ballistic",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2561619583",
+   "name": "Fortifications - Industrial",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2887532326",
+   "name": "Fortification Industrial - Citadel",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2385960678",
+   "name": "Fortifications - Neolithic",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3498575851",
+   "name": "Fortified Features Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3778942862",
+   "name": "Hemogen Pack - Emergency transfusion",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2407128339",
+   "name": "Camping Tent",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3678583415",
+   "name": "Ascension Megacorp",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3761021694",
+   "name": "Kiiro Ear and Tail Animation+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3854724128",
+   "name": "Ratkin Damaged Body Parts",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3760952204",
+   "name": "Wolfein Ear and Tail Animation",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3676343434",
+   "name": "Performance Esmolas",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3524116050",
+   "name": "Performance - Slower Pawn Tick Rate",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3357749890",
+   "name": "[ARY] Automatic Stump Chopping [1.5 to 1.7]",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3358642553",
+   "name": "[ARY] Automatic Stump Chopping [1.5-1.7] zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3742031864",
+   "name": "Monolyn Race",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3712430449",
+   "name": "No Negative Outcomes at Perfect Quality",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3835938747",
+   "name": "More Shader Visuals",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3238776309",
+   "name": "Simple FX: Vapor...Revaporized",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3721659501",
+   "name": "AI 智能漢化網絡 (AI Translation Network) 4.6",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1561769193",
+   "name": "Common Sense",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1778821244",
+   "name": "Non uno Pinata (don't drop items)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2562859859",
+   "name": "Self Dyeing",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3336572602",
+   "name": "Faction Customizer",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3719111173",
+   "name": "Mineuchi(Mercy Strike)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3570976046",
+   "name": "Magma Refinery",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2779404660",
+   "name": "Ratkin Weapons+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3240732935",
+   "name": "[Patch]Chips No HitPoints|芯片无耐久度",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3729066192",
+   "name": "中文原版随机名字",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3612572477",
+   "name": "AmorphouspolymerPotato",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3017163907",
+   "name": "Divine Order",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2955864975",
+   "name": "Medieval Fantasy Themed Quest Rewards",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3202008037",
+   "name": "The Profaned",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3245101540",
+   "name": "Show Buildable Material Count",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3421959154",
+   "name": "Cinders of the Embergarden",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "730936602",
+   "name": "Achtung!",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2009463077",
+   "name": "Harmony",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1332119637",
+   "name": "Range Finder",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3783714419",
+   "name": "Ratkin Shield Drafted Only",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1420979918",
+   "name": "Buildable Terrain v1",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2016331497",
+   "name": "Damage Indicators [1.7]",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2503894706",
+   "name": "Mines 2.0",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3818495827",
+   "name": "RimTalk 常识+ Rimtalk Common Knowledge+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1751884355",
+   "name": "Trait Rarity Colors",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3690191745",
+   "name": "Esc Closes Letters",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3244870513",
+   "name": "拼音搜索 Pinyin Quick Search",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3835512735",
+   "name": "The Dead Man's Switch - Synthriada",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3539609161",
+   "name": "Better Mountains",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3539609975",
+   "name": "Better Trees",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3328706359",
+   "name": "Deselect Zone",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3595247479",
+   "name": "ChezhouLib",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3736621496",
+   "name": "RimSimManagementFramework边缘模拟经营框架",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3790859494",
+   "name": "鼠族基因扩展",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3829985020",
+   "name": "赶海 | Beach Combing",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3847779615",
+   "name": "Combat Motion and Parry",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3822357701",
+   "name": "Quiet Wonders",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3551203752",
+   "name": "RimTalk",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3608181242",
+   "name": "RimTalk - Expand Memory",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3572694485",
+   "name": "Extra Armor For Cinder",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3584588840",
+   "name": "Just Help For Me",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3723972815",
+   "name": "RimIOT - Logistic Matrix",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3445623063",
+   "name": "SpeakUp畅所欲言 中文版",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2436747646",
+   "name": "Disco!",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2258431182",
+   "name": "What's That Mod",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3758115669",
+   "name": "Squeaky Ratkin",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3825352690",
+   "name": "研究队列 / Research Queue",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3478283526",
+   "name": "RomanceAgeFix",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3821140192",
+   "name": "Yayo Animation 1.7 + Tick Fix",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3832838270",
+   "name": "Smart Farming 1.7",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3632480044",
+   "name": "Layered Apparel",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3827006806",
+   "name": "Stylish Dialogs",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3828853814",
+   "name": "Stylish Dialog zh-packs",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2563508405",
+   "name": "[RH2] Uncle Boris' - Used Furniture",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3407965871",
+   "name": "Room Quality Colors",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3853282068",
+   "name": "More Light Mechs",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3814954055",
+   "name": "Custom Base Framework_cn",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2608665616",
+   "name": "[DN] Custom Mote Maker",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3219596926",
+   "name": "Medieval Overhaul",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3513846773",
+   "name": "Quality Colors (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2636621800",
+   "name": "Smart Turret Covering",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3399705740",
+   "name": "RimTunes",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3072579620",
+   "name": "Epochs - Incense",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3092351095",
+   "name": "Epochs - Pottery",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3336544632",
+   "name": "Epochs - Pyrinth",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3502180016",
+   "name": "Epochs - Tallow",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3272603920",
+   "name": "ↁ Elves (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3549336894",
+   "name": "Seed Fish Tool",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2202185773",
+   "name": "Smarter Construction",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2599784515",
+   "name": "Cybranian - Events",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3790858871",
+   "name": "Priest Of Lost Prodrakes",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3790855226",
+   "name": "Prodrake And Plumean Race",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3565275325",
+   "name": "SRALib",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3804419883",
+   "name": "Nivarian Sleep In Fridges QWQ",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3852703322",
+   "name": "The Dead Man's Switch - Lord of Automatroid",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2891797130",
+   "name": "Never Generate Relations",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2776681900",
+   "name": "More Medieval Helms and Armor",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2560133727",
+   "name": "Just cut it off! (Emergency Surgery)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3586338158",
+   "name": "Draconis Koelime",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3524491355",
+   "name": "[DHM]Hybrid-Powered Gravships",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2879761467",
+   "name": "Plant 24H And Setable Schedule",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3761190956",
+   "name": "HAR BodyPart Animate FrameWork",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3762460912",
+   "name": "[DG] Milira BodyPart Animation",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3761197692",
+   "name": "[DG] Ratkin BodyPart Animation",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3819156197",
+   "name": "[DG] Ratkin Bodypart Position Color Fix Upscale",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3759501329",
+   "name": "milira kiiro white witch Attire Expaned",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "836308268",
+   "name": "Dubs Bad Hygiene",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1446523594",
+   "name": "Dubs Mint Menus",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1662119905",
+   "name": "Dubs Mint Minimap",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2038874626",
+   "name": "Dubs Performance Analyzer",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1127530465",
+   "name": "Dubs Rimatomics",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1321849735",
+   "name": "Rimefeller",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3515165298",
+   "name": "Almost There! Fork",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3504061921",
+   "name": "Misc Traits",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3205295998",
+   "name": "Dynamic Trade Interface_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3501435888",
+   "name": "D-Music",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3752687460",
+   "name": "Easy Debug Log",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3675031461",
+   "name": "Wolfein - Imperial Data Analysis Tweaks",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3330807313",
+   "name": "Architecture of the Rim (incl. corners)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3796380591",
+   "name": "Medieval Overhaul: QoL & Fixes",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3607677521",
+   "name": "Ema outfits",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3824449001",
+   "name": "Character Editor - Milira Patch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2896244141",
+   "name": "EndlessGrowth_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "839005762",
+   "name": "Humanoid Alien Races",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "872762753",
+   "name": "MinifyEverything",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3750645978",
+   "name": "Hot Pot | 火锅!!",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3813689040",
+   "name": "Custom Base Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3838111458",
+   "name": "Weather Reimagined",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "935982361",
+   "name": "Better Workbench Management",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3787736781",
+   "name": "Capture Expansion",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3790772000",
+   "name": "Capture Expansion zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3462617228",
+   "name": "More Orders",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3167021055",
+   "name": "More Prop Categories",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3417393194",
+   "name": "ReplaceLib",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3740185419",
+   "name": "Storage Stats in Description",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3821183602",
+   "name": "Animal Tab — Unofficial Update",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3817820660",
+   "name": "RimMarket",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3735348421",
+   "name": "Nice Inventory Tab more slot",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3526957922",
+   "name": "[FSF] Better Exploration Loot",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1508341791",
+   "name": "[FSF] Filth Vanishes With Rain And Time",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3471461292",
+   "name": "乌萨奇的永久增益药水",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3228047321",
+   "name": "Blood Animations",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2651392585",
+   "name": "Punch Button",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2852881266",
+   "name": "Hyacinth's Ratkin Facial Animation",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3293914637",
+   "name": "Ratkin Anomaly+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3036302713",
+   "name": "Ratkin Faction+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2423311270",
+   "name": "Destroy Item",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3783522506",
+   "name": "Hospitality - Invite to Stay",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3660502489",
+   "name": "Medieval Overhaul: Small Planting",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3835261880",
+   "name": "更友好的Dubs建筑菜单 | Dubs Architecture Optimization",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3853785542",
+   "name": "Gloomy Furniture 1.7",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3854846702",
+   "name": "Milira: Vanilla Apparel",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "725747149",
+   "name": "Tilled Soil",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3556954433",
+   "name": "囚犯高心情不会越狱",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3523843973",
+   "name": "Cat Hiss",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2978572782",
+   "name": "Custom Quest Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3400259397",
+   "name": "I will be back",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3395870786",
+   "name": "Ratkin Patches+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3512466087",
+   "name": "QualityBuilder Unofficial 1.6",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3809562471",
+   "name": "Monolyn TerminalExtension",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3836456822",
+   "name": "Realistic Water",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2978713095",
+   "name": "Savegame Shrinker",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3588350309",
+   "name": "Draconis Koelime Balance Patch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3535481557",
+   "name": "Loading Progress",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3542771983",
+   "name": "Loading Progress（简中汉化）",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2574315206",
+   "name": "XML Extensions",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "826366050",
+   "name": "Stack XXL",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3820237507",
+   "name": "Monolyn：更好的洗礼",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1516158345",
+   "name": "Interaction Bubbles",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3657580708",
+   "name": "ISEKAI RPG LEVELING",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3659072039",
+   "name": "ISEKAI RPG LEVELING zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3462022144",
+   "name": "Doro dog",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3780387844",
+   "name": "Info Card Plus zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3624805128",
+   "name": "Nivarian Race",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3823866055",
+   "name": "[KCB] Mini Expeditions",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3827626881",
+   "name": "[KCB] Idle RimWorld",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3587440566",
+   "name": "装饰挂画-Decorative painting",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3555662938",
+   "name": "联合重工-UF Heavy Industries",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3582359510",
+   "name": "女武神星际运输机-Valkyrie Interstellar Transporter",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3698316804",
+   "name": "联合重工派系拓展-UFPC",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3556787706",
+   "name": "theMiniVacuumResistImplant",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3776715150",
+   "name": "Realistic Planets 2",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1701592470",
+   "name": "Level Up!",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3523235444",
+   "name": "Chill the Fork Out",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3840070377",
+   "name": "SQUISHY Melee - 简&繁汉化包",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3833438661",
+   "name": "SQUISHY Ranged - 简&繁汉化包",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3256133883",
+   "name": "Compact Hediffs_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3296924158",
+   "name": "Maru Race_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3852487907",
+   "name": "Dev In Your Language（1.7 Continue）",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2574656057",
+   "name": "Dev In Your Language_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3769179960",
+   "name": "[HLS] 鱼塘",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "830545304",
+   "name": "Master of Cooking",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "848513545",
+   "name": "Master of Crafting",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3775012680",
+   "name": "猫蛋特性拓展",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3556245703",
+   "name": "Haul Explicitly Reborn",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3438175685",
+   "name": "Auto Dissector",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3368426221",
+   "name": "Milira Cultivated SolarCrystal",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3824643733",
+   "name": "VPE Protector Rework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3833016652",
+   "name": "SQUISHY Ranged",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3839642536",
+   "name": "SQUISHY Melee",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3833680066",
+   "name": "baolei的动画增强",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3819747743",
+   "name": "Monolyn: Mecha · 墨诺灵机甲",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3528496623",
+   "name": "RuntimeGC [1.6/1.7] fork2",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3808319914",
+   "name": "绮罗流浪者扩展",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3628773219",
+   "name": "RimTalk DynamicColors 边缘世谭-言出多彩",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3534458015",
+   "name": "High Density Hydroponics",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3523734445",
+   "name": "Go the Fork to Sleep",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3473140562",
+   "name": "Wolfein Race",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3473147120",
+   "name": "Wolfein Race Facial Animation",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3526354009",
+   "name": "Replace Stuff - Continued",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3562365100",
+   "name": "RunAndGun - Continued",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3232242247",
+   "name": "Search and Destroy (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3526251680",
+   "name": "Smart Medicine - Continued",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1235181370",
+   "name": "Designator Shapes",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3736604730",
+   "name": "Milira RimSMFramework Expand",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3745917303",
+   "name": "Milira: Tony's Hair Salon",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2981211719",
+   "name": "[MUS]捕鱼装饰 FishingDecorative",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3744134041",
+   "name": "Nivarian Race: FrostDrakeEdict",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3748310957",
+   "name": "[HAR]Universal Race and Xeno Fix - 通用种族异种基因修复",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3578731212",
+   "name": "Auto Ability",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3796610291",
+   "name": "[DR] Build Outline（占地描边）",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3789796309",
+   "name": "[DR] Dream's Damage Indicators",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3286376165",
+   "name": "Cut plants before building (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2824117092",
+   "name": "Enter Here",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2039064466",
+   "name": "Expanded Incidents (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2898826891",
+   "name": "Harvest When Butchering",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3257781909",
+   "name": "Large Faction Bases (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3258852853",
+   "name": "Loot Boxes (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3056996662",
+   "name": "Mark That Pawn",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2296533470",
+   "name": "Pawn Education (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3346955193",
+   "name": "Perspective: Buildings (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2846919540",
+   "name": "Royal Thrumbos (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3545688635",
+   "name": "Save modlist as collection",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2036488024",
+   "name": "[sd] Bridges (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2475965842",
+   "name": "Show Me Your Hands",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3218690663",
+   "name": "Show Mod Updates",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3259932217",
+   "name": "Slave Rebellions Improved (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3261302741",
+   "name": "Smarter Deconstruction and Mining (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3012491521",
+   "name": "Smarter Visitors",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2358261479",
+   "name": "SS Lightning Rod (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2798767227",
+   "name": "Stuff List (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3311902091",
+   "name": "Tending Takes Time",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2900645347",
+   "name": "Vanilla Outposts Expanded Expanded: Ranch (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3570531169",
+   "name": "Visual XML Patches",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2886919774",
+   "name": "Yayo's Caravan (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2018384424",
+   "name": "Royalty Tweaks",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3697920753",
+   "name": "Architect Menu Optimizer",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3727983758",
+   "name": "Spellbook",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3768425355",
+   "name": "MUGB Goblin",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3773754928",
+   "name": "MUGB Goblin 简繁中文汉化包",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1635901197",
+   "name": "[NL] Facial Animation - WIP",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3628875027",
+   "name": "Wide Deep Drill - 广掘深钻井",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3028061958",
+   "name": "Character Editor 中文化",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3631632728",
+   "name": "RimTalk Dialogue Patch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2013476665",
+   "name": "Utility Columns",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3819556044",
+   "name": "Blueprints - 1.7 Waylith (Unofficial)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3713589764",
+   "name": "[OA]Oberonia Aurea Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3300291918",
+   "name": "[OA]Ratkin Gene Expand",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3159926804",
+   "name": "[OA]Ratkin Faction: Oberonia aurea",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3381392312",
+   "name": "[OA]Ratkin Scenario: Snowstorm Orphan",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1098354593",
+   "name": "Animals Logic",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3719628649",
+   "name": "[Og] Recruit Guest",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3513376486",
+   "name": "[Og] Repair Your Gear",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3509486825",
+   "name": "Hospitality (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2023507013",
+   "name": "Vanilla Expanded Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3282916380",
+   "name": "Cherry Picker zh 撷英 简繁汉化",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3477405110",
+   "name": "Milira Event Story Expand: The Tale of Milira",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3831078430",
+   "name": "RimWorld: Waves",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3832455703",
+   "name": "RimWorld: Waves汉化",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "927155256",
+   "name": "Simple sidearms",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3720844628",
+   "name": "GUILD FACTION ADD-ON - Isekai RPG Leveling zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3079295527",
+   "name": "[QW]房间统计数据染色",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3621922658",
+   "name": "Milira Addon: Fianchetto Variation",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3810840418",
+   "name": "Ratchurch 鼠教会",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3828413913",
+   "name": "Ratkin Shield Grip Patch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3522759531",
+   "name": "Bigger Gravships (and other Odyssey spaceship related settings)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3849136681",
+   "name": "ACB Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3853474101",
+   "name": "Aurora Containment Breach: Mizutsune",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3586780881",
+   "name": "Rim Plant Species Xeno",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3231090162",
+   "name": "What's Missing?",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3800928906",
+   "name": "明日方舟：罗德岛边境办事处",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3854807144",
+   "name": "明日方舟：罗德岛训练与专精 / Rhodes Island Training",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3655458570",
+   "name": "[1.7]边缘仙路-炊耕百味 RimImmortal-Farmcraft",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3478098371",
+   "name": "[1.7]边缘仙路-雕梁画栋 RimImmortal-Furniture",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3326145525",
+   "name": "[1.7]边缘仙路-俗世仙工 RimImmortal-Living",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3817061989",
+   "name": "Mines 2.0 简体中文",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3642675329",
+   "name": "RimTalk - Quests",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3070495204",
+   "name": "RimThunder - Core",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3852321284",
+   "name": "RimTurbo 1.7 - Performance Mod",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3827455227",
+   "name": "更多特性",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3811315616",
+   "name": "Ratkin Alchemy+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3394862242",
+   "name": "Ratkin Knights+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3842234865",
+   "name": "ↁ Elves (Continued) 1.7 zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3686159425",
+   "name": "BF5 Kill Feedback",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3772595392",
+   "name": "流畅拖拽选择 Smooth Drag Select",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3854520972",
+   "name": "EndlessGrowth — Data Overflow Fix & Performance Optimization for Extreme Values",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1783630214",
+   "name": "Humanoid Alien Races zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2024971883",
+   "name": "Vanilla Expanded Framework zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2905108493",
+   "name": "Animal_Tab_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2905110136",
+   "name": "Follow_Me_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2905109152",
+   "name": "Music_Manager_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3612632140",
+   "name": "RimTalk Event+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2478833213",
+   "name": "RPG Style Inventory Revamped",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3222246658",
+   "name": "[KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings [1.5-1.7]",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3764660820",
+   "name": "Transparent Ratkin Glasses",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3444927859",
+   "name": "Vanilla Factions Expanded - Medieval 2 zh pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2135654735",
+   "name": "Vanilla Plants Expanded zh pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3747127233",
+   "name": "Upgradable workbench",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3738454505",
+   "name": "菜篮子工程-外卖扩展",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3853826791",
+   "name": "边缘武技 Rim Melee Skills",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3769391585",
+   "name": "Monolyn Expansion: The Forgotten",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3826819134",
+   "name": "[CY's Baby Series] Ratkin Baby / 鼠族寶寶事件擴展",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3582880007",
+   "name": "Silversol's - CHS",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3821503892",
+   "name": "超维存储SuperDimensionalStorage",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3626456960",
+   "name": "Milira:Wings of Democracy",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2894401734",
+   "name": "EndlessGrowth",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3522907382",
+   "name": "Vehicle Framework",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1578693166",
+   "name": "NewRatkinPlus",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3272638918",
+   "name": "Advanced Mechanoids_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3270713366",
+   "name": "Pocket Sand_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3231575678",
+   "name": "Smart Speed_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3268299107",
+   "name": "Mech Work Tab",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3532361341",
+   "name": "Mech Work Tab（简中汉化）",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3680538502",
+   "name": "米莉安扩展-主教侧卫型简繁汉化补丁 Milira Addon: Fianchetto Variation zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2853407446",
+   "name": "Shella Backgrounds",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3825361349",
+   "name": "Vanilla Cooking Expanded - Raw Fish",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3666549755",
+   "name": "RIM Enchantment Craft",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3818640415",
+   "name": "[SYR] Processor Framework - Legacy Edition",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3821173462",
+   "name": "Ratkin Commune+",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3732449035",
+   "name": "鼠族公社拓展——叙事者及特殊雕像体验版",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3821164503",
+   "name": "小推车：运输与效率",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3116965370",
+   "name": "鼠族名称扩展RatkinNamePlus",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2113372560",
+   "name": "TradeHelper",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3525851843",
+   "name": "Odyssey Transport Shuttle",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3446237098",
+   "name": "CeleTech Arsenal MKIII",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3598139446",
+   "name": "Elite Raid Plus",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3540066516",
+   "name": "Universal Blueprints",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3851653350",
+   "name": "Adaptive Vehicle Gate 自适应载具门",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "761421485",
+   "name": "Allow Tool",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "818773962",
+   "name": "HugsLib",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3833487148",
+   "name": "Stylish Dialogs事件窗口优化 Event Window Optimization",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3794118396",
+   "name": "[UR] Settlement Visit Tracker",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3422615030",
+   "name": "瓦莱丽的米莉拉扩展包",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2817638066",
+   "name": "Maru Race",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3472275628",
+   "name": "Dark Ages : Beasts and Monsters",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3475624495",
+   "name": "Dark Ages : Beasts and Monsters zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3656535001",
+   "name": "Vanilla Landmarks Expanded zh-pack",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2102143149",
+   "name": "Vanilla Furniture Expanded - Props and Decor",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2842502659",
+   "name": "Vanilla Psycasts Expanded",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "1874644848",
+   "name": "Character Editor",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3513064727",
+   "name": "PATCHED 1.7 Call Trade Ships",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3797541313",
+   "name": "[WG] WOWGAG's Performance Patch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3762723122",
+   "name": "[WG] RimPacts - Diplomacy Overhaul",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2883401175",
+   "name": "中文人物名字",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3526744063",
+   "name": "[汉化]Odyssey Transport Shuttle更多奥德赛运输机",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3782727983",
+   "name": "一查",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3313313985",
+   "name": "Ancient amorphous threat",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3651549406",
+   "name": "Auto Cycle Mech Gestation",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3840993159",
+   "name": "Ratkin Texture Upgrade Version 1.7 Patch",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3855156489",
+   "name": "Zombrex - Steam Railway (蒸汽铁路)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3342597518",
+   "name": "Music Manager zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3171013935",
+   "name": "Small Hot Spring (Continued)",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3020706506",
+   "name": "Dynamic Trade Interface",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2919520691",
+   "name": "Smart Turret Covering_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "2898638732",
+   "name": "NewRatkinPlus_zh",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3744475229",
+   "name": "[ZL]BetterDevMode",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3643491142",
+   "name": "Universal Apparel Tweaker",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  },
+  {
+   "workshopId": "3566594348",
+   "name": "Ratkin CreepJoiners",
+   "packageId": "",
+   "localPresent": "Y",
+   "note": ""
+  }
+ ]
+}
